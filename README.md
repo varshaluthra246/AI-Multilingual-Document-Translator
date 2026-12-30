@@ -6,6 +6,8 @@ An intelligent AI Multilingual Document Translator built using Python, Streamlit
 
 The application helps users overcome language barriers, simplify document translation, and process multilingual content efficiently.
 
+<a href = "https://ai-multilingual-document-translator.streamlit.app/"> <b> VIEW LIVE PROJECT </b> </a>
+
 # ✨ Features
 # 📁 1. Document Upload & Management
 
